@@ -8,19 +8,7 @@ engine, the same configuration and the same certificate, in a small window plus
 a status/PTT widget that lives in the Pi panel — the way the macOS app lives in
 the menu bar.
 
-```
-┌ SVXConnect ─────────────────────────────────────────────────────────┐
-│ ● connected  reflector.be.svx.link:5300  id 8886  nodes 68  cert ok  │
-│ Talkgroups         │  Active                                         │
-│  ▸ 8   ++   ● 12s  │   8   ON4XYZ   12s                              │
-│    1745 +   2m     │  Recent                                         │
-│  Audio             │   8   ON4ZZZ   0:42  1m ago                     │
-│  MIC ▁▃▅  SPK ▁▂    │                                                 │
-│  VOL ────●──  80%   │                                                 │
-│ [ TRANSMIT (hold / Space) ]        [Lock]  [Reconnect]               │
-└─────────────────────────────────────────────────────────────────────┘
-                                             panel:  … 15:31  ● TG 8
-```
+![SVXConnect running on Raspberry Pi OS — the window plus the panel widget](docs/screenshot.png)
 
 > **Raspberry Pi only, by design.** It targets the Pi's default Wayland desktop
 > (labwc + `wf-panel-pi`). It is not built for other Linux compositors.
