@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=SVXConnect
+GenericName=SvxLink Reflector Client
+Comment=Talk on SvxLink reflectors
+Exec=svxconnect-gui
+Icon=svxconnect
+Terminal=false
+Categories=AudioVideo;Audio;HamRadio;Network;
+Keywords=svxlink;ham;radio;reflector;ptt;
+StartupNotify=true
+StartupWMClass=svxconnect-gui
