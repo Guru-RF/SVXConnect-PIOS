@@ -133,4 +133,10 @@ Nothing about the protocol, config format or PKI layout is duplicated.
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Joeri Van Dooren, ON6URE.
+MIT — see [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES).
+
+Copyright (c) 2026 Diëlectricum BV. Written by Joeri Van Dooren, ON6URE.
+
+SVXConnect-PIOS is built with **GTK 3**, used under the GNU Lesser General
+Public License version 2.1. GTK is linked dynamically and unmodified; you may
+replace it with a modified version and relink.

@@ -1,0 +1,58 @@
+SVXConnect-PIOS — third-party components
+========================================
+
+SVXConnect-PIOS itself is licensed under the MIT License (see LICENSE).
+Copyright (c) 2026 Diëlectricum BV.
+
+
+GTK 3
+-----
+Copyright (C) the GTK Team and contributors.
+
+SVXConnect-PIOS uses GTK 3 under the GNU Lesser General Public License,
+version 2.1 or later (LGPL-2.1-or-later). GTK is linked DYNAMICALLY and is not
+modified.
+
+  You may modify the GTK libraries this program uses, and relink this program
+  against your modified version. On a Raspberry Pi OS installation the GTK
+  libraries are the distribution's own shared libraries and may simply be
+  replaced.
+
+Full licence text:
+  Debian/Raspberry Pi OS   /usr/share/common-licenses/LGPL-2.1
+  upstream                 https://www.gtk.org/
+
+The optional wf-panel-pi widget additionally uses gtkmm and glibmm, both
+LGPL-2.1-or-later, on the same terms.
+
+
+SVXConnect-CLI core (third_party/svxconnect-cli)
+------------------------------------------------
+Copyright (c) 2026 Diëlectricum BV. MIT License.
+The reflector client, mTLS, AES-GCM, Opus, jitter buffer, talkgroup manager,
+control FIFO, run lock and status export are compiled from this tree.
+https://github.com/Guru-RF/SVXConnect-CLI
+
+That core in turn brings in, and its own THIRD-PARTY-NOTICES describes in full:
+
+  libopus     BSD-3-Clause
+  OpenSSL 3   Apache-2.0
+  ncurses     X11-style (MIT-like) — only for the CLI's terminal interface,
+              which this GUI does not build
+  miniaudio   vendored; Unlicense OR MIT-0, taken here under MIT-0,
+              Copyright 2026 David Reid
+
+miniaudio dlopen()s the system audio client libraries at runtime rather than
+linking them:
+  alsa-lib   (LGPL-2.1-or-later) — runtime dlopen of libasound.so.2
+  libpulse   (LGPL-2.1-or-later) — runtime dlopen of libpulse.so.0
+Neither is a build dependency and neither is distributed with this project.
+
+
+Code provenance
+---------------
+The SvxLink reflector v3 protocol, TLS, AES-GCM and Opus layers originate in
+the copyright holder's own prior C work and are made available under the MIT
+License by the copyright holder.
+
+No code from the upstream SvxLink project (GPL-2.0) has been copied.
